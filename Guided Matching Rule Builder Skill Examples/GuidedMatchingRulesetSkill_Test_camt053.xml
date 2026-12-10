@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- FICTIONAL TEST DATA for the FinDock AI skills whitepaper. Not a real bank statement. -->
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.02" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <BkToCstmrStmt>
+    <GrpHdr>
+      <MsgId>TESTBANK-STMT-20261207</MsgId>
+      <CreDtTm>2026-12-08T06:00:00</CreDtTm>
+    </GrpHdr>
+    <Stmt>
+      <Id>TESTBANK-20261207-001</Id>
+      <ElctrncSeqNb>341</ElctrncSeqNb>
+      <CreDtTm>2026-12-08T06:00:00</CreDtTm>
+      <FrToDt><FrDtTm>2026-12-07T00:00:00</FrDtTm><ToDtTm>2026-12-07T23:59:59</ToDtTm></FrToDt>
+      <Acct>
+        <Id><IBAN>NL13TEST0123456789</IBAN></Id>
+        <Ccy>EUR</Ccy>
+        <Ownr><Nm>GM Test Foundation</Nm></Ownr>
+      </Acct>
+      <Bal><Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">1000.00</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-12-07</Dt></Dt></Bal>
+      <Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">1703.25</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-12-07</Dt></Dt></Bal>
+      <TxsSummry>
+        <TtlNtries><NbOfNtries>22</NbOfNtries></TtlNtries>
+        <TtlCdtNtries><NbOfNtries>18</NbOfNtries><Sum>755.50</Sum></TtlCdtNtries>
+        <TtlDbtNtries><NbOfNtries>4</NbOfNtries><Sum>52.25</Sum></TtlDbtNtries>
+      </TxsSummry>
+      <Ntry>
+        <NtryRef>01</NtryRef>
+        <Amt Ccy="EUR">25.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-01</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">25.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Emma Clarke</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL24TEST1000000001</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>FD-2026-000101</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>02</NtryRef>
+        <Amt Ccy="EUR">10.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-02</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">10.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Lucas Moreau</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL94TEST1000000002</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>FD-2026-000102</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>03</NtryRef>
+        <Amt Ccy="EUR">50.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-03</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">50.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Sofia Rossi</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL67TEST1000000003</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>FD-2026-000103</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>04</NtryRef>
+        <Amt Ccy="EUR">15.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-04</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">15.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Daniel Okafor</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL40TEST1000000004</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>FD-2026-000104</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>05</NtryRef>
+        <Amt Ccy="EUR">100.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-05</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">100.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Green Valley Foundation</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL13TEST1000000005</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>FD-2026-000105</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>06</NtryRef>
+        <Amt Ccy="EUR">20.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-06</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">20.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Mia Schneider</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL83TEST1000000006</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>FD-2026-000106</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>07</NtryRef>
+        <Amt Ccy="EUR">35.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-07</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">35.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Carlos Mendes</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL56TEST1000000007</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>Gift december ref FD-2026-000107 thank you!</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>08</NtryRef>
+        <Amt Ccy="EUR">12.50</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-08</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">12.50</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Aisha Rahman</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL29TEST1000000008</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>fd2026000108 monthly contribution</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>09</NtryRef>
+        <Amt Ccy="EUR">40.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-09</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">40.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Liam O'Connor</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL02TEST1000000009</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>Membership 2027 / FD-2026-000109 / L. O'Connor</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>10</NtryRef>
+        <Amt Ccy="EUR">30.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-10</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">30.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Yuki Tanaka</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL72TEST1000000010</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>For a good cause</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>11</NtryRef>
+        <Amt Ccy="EUR">5.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-11</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">5.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Noah Lindqvist</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL45TEST1000000011</IBAN></Id></DbtrAcct>
+            </RltdPties>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>12</NtryRef>
+        <Amt Ccy="EUR">75.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-12</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">75.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Priya Nair</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL18TEST1000000012</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>donation</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>13</NtryRef>
+        <Amt Ccy="EUR">20.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-13</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">20.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Mateo Garcia</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL88TEST1000000013</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>Gift</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>14</NtryRef>
+        <Amt Ccy="EUR">250.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-14</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">250.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Northwind Events Ltd</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL61TEST1000000014</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>Sponsoring event</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>15</NtryRef>
+        <Amt Ccy="EUR">8.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-15</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">8.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Anna Kowalski</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL34TEST1000000015</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>FD-2026-999999</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>16</NtryRef>
+        <Amt Ccy="EUR">30.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-16</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">30.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Emma Clarke</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL24TEST1000000001</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>FD-2026-000116</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>17</NtryRef>
+        <Amt Ccy="EUR">5.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-17</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">5.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Lucas Moreau</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL94TEST1000000002</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>FD-2026-000117</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>18</NtryRef>
+        <Amt Ccy="EUR">25.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-18</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RCDT</Cd><SubFmlyCd>ESCT</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">25.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>Sofia Rossi</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL67TEST1000000003</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>FD-2026-000118</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>19</NtryRef>
+        <Amt Ccy="EUR">12.50</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-19</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RDDT</Cd><SubFmlyCd>UPDD</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>FD-DD-2026-000201</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">12.50</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Cdtr><Nm>Aisha Rahman</Nm></Cdtr>
+              <CdtrAcct><Id><IBAN>NL29TEST1000000008</IBAN></Id></CdtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>Return</Ustrd></RmtInf>
+            <RtrInf><Rsn><Cd>AC04</Cd></Rsn></RtrInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>20</NtryRef>
+        <Amt Ccy="EUR">15.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-20</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RDDT</Cd><SubFmlyCd>UPDD</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>FD-DD-2026-000202</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">15.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Cdtr><Nm>Daniel Okafor</Nm></Cdtr>
+              <CdtrAcct><Id><IBAN>NL40TEST1000000004</IBAN></Id></CdtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>Return</Ustrd></RmtInf>
+            <RtrInf><Rsn><Cd>MD06</Cd></Rsn></RtrInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>21</NtryRef>
+        <Amt Ccy="EUR">20.00</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-21</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>PMNT</Cd><Fmly><Cd>RDDT</Cd><SubFmlyCd>UPDD</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>FD-DD-2026-000203</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">20.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Cdtr><Nm>Mia Schneider</Nm></Cdtr>
+              <CdtrAcct><Id><IBAN>NL83TEST1000000006</IBAN></Id></CdtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>Return</Ustrd></RmtInf>
+            <RtrInf><Rsn><Cd>AM04</Cd></Rsn></RtrInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <NtryRef>22</NtryRef>
+        <Amt Ccy="EUR">4.75</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-07</Dt></BookgDt>
+        <ValDt><Dt>2026-12-07</Dt></ValDt>
+        <AcctSvcrRef>TESTBANK-20261207-22</AcctSvcrRef>
+        <BkTxCd><Domn><Cd>ACMT</Cd><Fmly><Cd>MDOP</Cd><SubFmlyCd>CHRG</SubFmlyCd></Fmly></Domn></BkTxCd>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">4.75</Amt></TxAmt></AmtDtls>
+            <RmtInf><Ustrd>Bank charges November 2026</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+    </Stmt>
+  </BkToCstmrStmt>
+</Document>
